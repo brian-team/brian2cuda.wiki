@@ -1,1 +1,12 @@
-Welcome to the brian2cuda wiki!
+Welcome to the brian2cuda wiki! This is a collection of documentation bits
+which will eventually be turned into a readthedocs page.
+
+## Brian2CUDA implementations
+  - [Random number generation](Random-number-generation)
+
+
+## Notes on Brian2 internals
+  - [Function implementations](Function-implementations)
+
+## Brian2CUDA tools and scripts
+  - Check out brian2cuda/tools/README.md for infos on test suite run scripts.
