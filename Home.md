@@ -3,6 +3,7 @@ which will eventually be turned into a readthedocs page.
 
 ## Brian2CUDA implementations
   - [Random number generation](Random-number-generation)
+  - [Codeobject kernels](Codeobject-kernels)
 
 
 ## Notes on Brian2 internals
